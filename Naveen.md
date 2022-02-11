@@ -1,3 +1,11 @@
+# Friday, February 11, 2022
+
+We are working on the swagger page and tried to finish by end of the day.
+
+# Wednesday, February 9, 2022
+
+We were working locally and ran into some challenges, so we sat down together and decided on the adjustments that needed to be made to our project.
+
 # Monday, February 7, 2022
 
 We work on documentation sites as a milestone and we completed our documenting hosting site. (https://naveentanuku.github.io/TopicOfTheDay-doc)
