@@ -1,31 +1,62 @@
-## # Friday, February 11, 2022
+##Friday, March 01, 2022
 
-## We are working on the swagger page and tried to finish by end of the day.
+Working on github authentication on login and register page.
 
-## # Wednesday, February 9, 2022
+##Friday, February 28, 2022
 
-## We were working locally and ran into some challenges, so we sat down together and decided on the adjustments that needed to be made to our project.
+We're looking for resources and figuring out how to connect our app to Github.
 
-## # Monday, February 7, 2022
+##Friday, February 25, 2022
 
-## We work on documentation sites as a milestone and we completed our documenting hosting site. (https://naveentanuku.github.io/TopicOfTheDay-doc)
+putting together all of the requirements to work on the initial testing of our project
 
-## # Friday, Feb 4, 2022 
+##Friday, February 21, 2022
 
-## For our project, I have created a documentation site.
+Here is the link to Solar Cloud, which we introduced to our project.
+[https://sonarcloud.io/project/overview?id=NaveenTanuku_TopicDay](https://sonarcloud.io/project/overview?id=NaveenTanuku_TopicDay)
 
-## # Friday, Jan 31, 2022 
+##Friday, February 19, 2022
 
-## Added social on the login page and tried to authenticate it.
+Here are the URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues.
 
-## # Friday, Jan 24, 2022 
+[https://analytics.google.com/analytics/web/#/p304383753/reports/reportinghub?params=_u..nav%3Dmaui&collectionId=life-cycle](https://analytics.google.com/analytics/web/#/p304383753/reports/reportinghub?params=_u..nav%3Dmaui&collectionId=life-cycle)
 
-## Enhanced the register page of the application.
+##Friday, February 16, 2022
 
-## # Friday, Jan 22, 2022 
+We've been working on Google Analytics tracking data for our project.
 
-## Edited the UI of the login page
+##Friday, February 14, 2022
 
-## # Friday, Jan 21, 2022 
+We have been working on integrating Heroku deployment pipelines into our project.
 
-## I created the wiki page with the project description and also created a wiki page with the name to know about the tasks. I designed a custom footer for our project wiki page alongside a personal wiki page.
+##Friday, February 11, 2022
+
+We are working on the swagger page and tried to finish by end of the day.
+
+##Wednesday, February 9, 2022
+
+We were working locally and ran into some challenges, so we sat down together and decided on the adjustments that needed to be made to our project.
+
+##Monday, February 7, 2022
+
+We work on documentation sites as a milestone and we completed our documenting hosting site. (https://naveentanuku.github.io/TopicOfTheDay-doc)
+
+##Friday, Feb 4, 2022 
+
+For our project, I have created a documentation site.
+
+##Friday, Jan 31, 2022 
+
+Added social on the login page and tried to authenticate it.
+
+##Friday, Jan 24, 2022 
+
+Enhanced the register page of the application.
+
+##Friday, Jan 22, 2022 
+
+Edited the UI of the login page
+
+##Friday, Jan 21, 2022 
+
+I created the wiki page with the project description and also created a wiki page with the name to know about the tasks. I designed a custom footer for our project wiki page alongside a personal wiki page.
