@@ -1,6 +1,10 @@
+### Wednesday, March 16, 2022
+
+We attempted to resolve issues with GitHub login but were unable to find a solution.
+
 ### Friday, March 01, 2022
 
-Working on github authentication on login and register page.
+Working on GitHub authentication on login and register page.
 
 ### Friday, February 28, 2022
 
