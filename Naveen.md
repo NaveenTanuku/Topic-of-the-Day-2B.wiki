@@ -1,3 +1,24 @@
+### Wednesday, April 01, 2022
+
+Changed some source web pages and also aligned the fonts.
+
+
+### Wednesday, March 30, 2022
+
+Worked on the migration of database and create the new migrations
+
+### Wednesday, March 27, 2022
+
+Worked on the failure of GitHub actions and also worked on creating the test reports.
+
+### Wednesday, March 25, 2022
+
+Worked on GitHub authentication and changed all required code.
+
+### Wednesday, March 21, 2022
+
+We updated all of the links and information about controllers.
+
 ### Wednesday, March 16, 2022
 
 We attempted to resolve issues with GitHub login but were unable to find a solution.
