@@ -16,3 +16,8 @@ We are a group of two and the name of our group is GDP2-Sec3-08. We have already
 | :---        |    :----:   |          ---: |
 | [**Arnav Akula**](https://github.com/Arnavakula7474)      | Front-End-Developer       | S542308@nwmissouri.edu   |
 | [**Naveen Tanuku**](https://github.com/NaveenTanuku)   | Back-End-Developer        | S542000@nwmissouri.edu      |
+
+
+#### UI Sketchs: 
+
+![Welcome Page](https://github.com/NaveenTanuku/Topic-of-the-Day-2B/blob/main/Images/Welcome.PNG)
